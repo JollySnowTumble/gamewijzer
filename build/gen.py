@@ -17,9 +17,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "public"
 e = html.escape
 CATNAAM = {c["slug"]: c["naam"] for c in CATS}
-NETWERK = [("SpelletjesHiHi.com", MAIN + "/"), ("SpelletjesHiHi.gitlab.io", "https://spelletjeshihi.gitlab.io/"),
-           ("Mahjong-NL", "https://mahjong-nl.gitlab.io/"), ("FreeCell-NL", "https://freecell-nl.gitlab.io/"),
-           ("Sudoku-NL", "https://sudoku-nl.gitlab.io/")]
+NETWERK = [("SpelletjesHiHi.com", MAIN + "/")]
 
 
 def fetch(url, dest):
