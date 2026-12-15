@@ -127,7 +127,7 @@ CTA = f'''<aside class="cta" aria-label="Gratis spelletjes">
 <p class="cta-h">Klik. Speel. Klaar!</p>
 <p>Direct spelen in je browser, zonder download.</p>
 <a class="btn lime" href="{MAIN}/">Nu gratis spelen <span aria-hidden="true">→</span></a>
-<a class="ulink" href="https://spelletjeshihi.gitlab.io/">Naar SpelletjesHiHi.gitlab.io <span aria-hidden="true">↗</span></a>
+<a class="ulink" href="{MAIN}/">Naar SpelletjesHiHi <span aria-hidden="true">↗</span></a>
 </aside>'''
 
 
