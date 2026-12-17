@@ -27,6 +27,14 @@ def fetch(url, dest):
         dest.write_bytes(r.read())
 
 
+def dt(a):
+    return a.get("datum", DATUM)
+
+
+def dnl(a):
+    return a.get("datum_nl", DATUM_NL)
+
+
 def minuten(a):
     woorden = len(re.sub(r"<[^>]+>", " ", a["body"]).split())
     return max(2, round(woorden / 200))
@@ -109,7 +117,7 @@ def page(path, title, desc, body, nav="", ld=None, noindex=False):
 
 def card(a):
     return (f'<a class="card" href="/artikel/{a["slug"]}/"><img src="/img/{a["game"]}.png" alt="" width="1200" height="630" loading="lazy">'
-            f'<div class="cbody"><div class="chips">{chips(a)}<span class="date">{DATUM_NL}</span></div>'
+            f'<div class="cbody"><div class="chips">{chips(a)}<span class="date">{dnl(a)}</span></div>'
             f'<h3>{e(a["titel"])}</h3><p>{e(a["desc"])}</p></div></a>')
 
 
@@ -156,7 +164,7 @@ def build():
 <div class="wrap">
 <section class="sec"><h2>Uitgelicht deze week</h2>
 <a class="feat" href="/artikel/{top["slug"]}/"><img src="/img/{top["game"]}.png" alt="" width="1200" height="630">
-<div><div class="chips">{chips(top)}<span class="date">{DATUM_NL}</span></div><h3>{e(top["titel"])}</h3><p>{e(top["desc"])}</p></div></a></section>
+<div><div class="chips">{chips(top)}<span class="date">{dnl(top)}</span></div><h3>{e(top["titel"])}</h3><p>{e(top["desc"])}</p></div></a></section>
 <section class="sec"><div class="sh"><h2>Nieuwste artikelen</h2><a href="/artikelen/">Alles bekijken →</a></div>
 <div class="grid">{"".join(card(a) for a in nieuw if a is not top)}</div></section>
 <section class="sec"><div class="sh"><h2>Trending games</h2><a href="/trending/">Meer →</a></div>{trend_list(5)}</section>
@@ -197,19 +205,19 @@ def build():
 <div class="chips">{chips(a)}</div>
 <h1>{e(a["titel"])}</h1>
 <p class="lead">{e(a["desc"])}</p>
-<p class="meta">Door de redactie van {NAAM} · Gepubliceerd {DATUM_NL} · {minuten(a)} min lezen</p>
+<p class="meta">Door de redactie van {NAAM} · Gepubliceerd {dnl(a)} · {minuten(a)} min lezen</p>
 <img class="cover" src="/img/{a["game"]}.png" alt="{e(a["kort"])}" width="1200" height="630">
-<dl class="facts"><div><dt>Spel</dt><dd>{e(a["kort"])}</dd></div><div><dt>Platform</dt><dd>{e(a["platform"])}</dd></div><div><dt>Bedenker</dt><dd>{e(a["maker"])}</dd></div><div><dt>Feiten gecheckt</dt><dd>{DATUM_NL}</dd></div></dl>
-<aside class="play"><p><b>Zin in een potje {e(a["kort"])}?</b> Speel het gratis bij SpelletjesHiHi, direct in je browser en zonder download.</p><a class="btn" href="{a["speel"][0][1]}">▶ Nu spelen</a></aside>
+<dl class="facts"><div><dt>Spel</dt><dd>{e(a["kort"])}</dd></div><div><dt>Platform</dt><dd>{e(a["platform"])}</dd></div><div><dt>Bedenker</dt><dd>{e(a["maker"])}</dd></div><div><dt>Feiten gecheckt</dt><dd>{dnl(a)}</dd></div></dl>
+<aside class="play"><p>{a.get("play") or f'<b>Zin in een potje {e(a["kort"])}?</b> Speel het gratis bij SpelletjesHiHi, direct in je browser en zonder download.'}</p><a class="btn" href="{a["speel"][0][1]}">▶ Nu spelen</a></aside>
 <details class="toc" open><summary>Inhoud</summary><ol>{t}<li><a href="#waar-spelen">Waar speel je {e(a["kort"])} gratis?</a></li><li><a href="#bronnen">Bronnen</a></li></ol></details>
 <div class="prose">{a["body"]}
 <h2 id="waar-spelen">Waar speel je {e(a["kort"])} gratis?</h2><ul>{speel}</ul>
-<h2 id="bronnen">Bronnen</h2><p class="small">Gecontroleerd op {DATUM_NL}. Klopt er iets niet? <a href="/contact/">Laat het ons weten</a>.</p><ol class="bronnen">{bron}</ol>
+<h2 id="bronnen">Bronnen</h2><p class="small">Gecontroleerd op {dnl(a)}. Klopt er iets niet? <a href="/contact/">Laat het ons weten</a>.</p><ol class="bronnen">{bron}</ol>
 </div>
 <section class="sec"><h2>Lees ook</h2><div class="grid three">{"".join(card(x) for x in rel[:3])}</div></section>
 </article>'''
         ld = [{"@context": "https://schema.org", "@type": "Article", "headline": a["titel"], "description": a["desc"],
-               "image": SITE + f"/img/{a['game']}.png", "datePublished": DATUM, "dateModified": DATUM, "inLanguage": "nl",
+               "image": SITE + f"/img/{a['game']}.png", "datePublished": dt(a), "dateModified": dt(a), "inLanguage": "nl",
                "author": {"@type": "Organization", "name": f"Redactie {NAAM}", "url": SITE + "/over/"}, "publisher": org,
                "mainEntityOfPage": SITE + f"/artikel/{a['slug']}/",
                "citation": [u for _, u in a["bronnen"]]},
@@ -252,10 +260,11 @@ def build():
     # sitemap, rss, robots
     paths = ["/", "/artikelen/", "/trending/", "/categorie/"] + [f"/categorie/{c['slug']}/" for c in CATS] + \
             [f"/artikel/{a['slug']}/" for a in ARTIKELEN] + ["/over/", "/contact/", "/privacy/"]
+    LASTMOD = {f"/artikel/{a['slug']}/": dt(a) for a in ARTIKELEN}
+    LASTMOD["/"] = LASTMOD["/artikelen/"] = max(dt(a) for a in ARTIKELEN)
     (OUT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
-        "".join(f"  <url><loc>{SITE}{p}</loc><lastmod>{DATUM}</lastmod></url>\n" for p in paths) + "</urlset>\n", encoding="utf-8")
-    pub = format_datetime(datetime(2026, 12, 15, 9, 0, tzinfo=timezone.utc))
-    items = "".join(f"<item><title>{e(a['titel'])}</title><link>{SITE}/artikel/{a['slug']}/</link><guid>{SITE}/artikel/{a['slug']}/</guid><pubDate>{pub}</pubDate><description>{e(a['desc'])}</description></item>" for a in ARTIKELEN)
+        "".join(f"  <url><loc>{SITE}{p}</loc><lastmod>{LASTMOD.get(p, DATUM)}</lastmod></url>\n" for p in paths) + "</urlset>\n", encoding="utf-8")
+    items = "".join(f"<item><title>{e(a['titel'])}</title><link>{SITE}/artikel/{a['slug']}/</link><guid>{SITE}/artikel/{a['slug']}/</guid><pubDate>{format_datetime(datetime.fromisoformat(dt(a)).replace(hour=9, tzinfo=timezone.utc))}</pubDate><description>{e(a['desc'])}</description></item>" for a in ARTIKELEN)
     (OUT / "rss.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>{NAAM}</title><link>{SITE}/</link><description>{SUB}</description><language>nl</language>{items}</channel></rss>\n', encoding="utf-8")
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nDisallow: /zoeken/?\n\nSitemap: {SITE}/sitemap.xml\n", encoding="utf-8")
     print("OK:", len(paths), "pagina's in sitemap,", len(ARTIKELEN), "artikelen")
