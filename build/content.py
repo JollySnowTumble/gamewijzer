@@ -11,9 +11,88 @@ CATS = [
      "intro": "Cijferpuzzels en schuifpuzzels zoals sudoku en 2048: rustig nadenken, geen haast."},
     {"slug": "bordspellen", "naam": "Bordspellen",
      "intro": "Klassieke bordspellen zoals dammen, uitgelegd met de officiële regels."},
+    {"slug": "arcade", "naam": "Arcade",
+     "intro": "Ren-, spring- en behendigheidsspellen die je direct in je browser speelt."},
 ]
 
 ARTIKELEN = [
+{
+"slug": "kerstman-spelletjes-gratis",
+"cat": "arcade", "trending": 7, "game": "rendieren-redden",
+"datum": "2026-12-17", "datum_nl": "17 december 2026",
+"titel": "Kerstman spelletjes: 5 gratis spellen direct in je browser",
+"kort": "Kerstman spelletjes",
+"desc": "Op zoek naar gratis kerstman spelletjes voor pc of telefoon? Wij zetten 5 gecontroleerde browsergames op een rij, van rennen tot rendieren redden.",
+"platform": "Browser op telefoon en pc",
+"maker": "Verschillende makers (zie per spel)",
+"play": "<b>Zin in een kerstspel?</b> Speel Kerstman Rendieren Redden gratis bij SpelletjesHiHi, direct in je browser en zonder download.",
+"speel": [("Kerstman Rendieren Redden op SpelletjesHiHi", MAIN + "/spel/rendieren-redden/")],
+"body": """
+<p>Nu Sinterklaas weer naar Spanje is, draait het op veel schermen om de Kerstman. Voor wie zin heeft in een kerstman spel online zonder eerst iets te installeren, zijn er vijf gratis browsergames om uit te kiezen. Hieronder zie je per titel wat je kunt verwachten.</p>
+<h2 id="spellen">De leukste kerstman spelletjes</h2>
+<h3>1. Kerstman Rendieren Redden</h3>
+<p>In dit arcade- en behendigheidsspel loop je met de Kerstman langs wachtende kinderen aan de grachten om cadeaus te bezorgen. Daarna bevrijd je het rendier uit de kooi, zodat het de slee naar het volgende level trekt. Je beweegt op pc met A/D of de pijltjestoetsen en springt met W, pijltje omhoog of de spatiebalk; op een touchscreen gebruik je de knoppen ◀, ▶, ▲ en ▼. Via het menu „9 RENDIER-LEVELS” kies je zelf een van de 9 levels. Na level 9 vliegt de Kerstman met alle rendieren naar huis.</p>
+<ul>
+<li><strong>Voor wie:</strong> spelers en gezinnen die een overzichtelijk gratis kerstspel met vaste levels zoeken.</li>
+<li><strong>Platform:</strong> browser op pc, telefoon en tablet; 0,3 MB, zonder downloaden.</li>
+<li><strong>Spelen:</strong> <a href="https://spelletjeshihi.com/spel/rendieren-redden/">Kerstman Rendieren Redden op SpelletjesHiHi</a></li>
+</ul>
+<h3>2. Santa Games</h3>
+<p>In dit 2D-platformspel van Treze Games zijn de kerstcadeaus kwijtgeraakt en verschijnt de slee pas als je alle cadeaus in het level hebt verzameld. Je rent en springt met het toetsenbord, schakelt kobolden uit door op hun hoofd te springen en ontwijkt stekels. Het spel is gratis; alleen na een game over kun je een advertentie bekijken om verder te spelen.</p>
+<ul>
+<li><strong>Voor wie:</strong> liefhebbers van klassieke 2D-platformspellen op toetsenbord.</li>
+<li><strong>Platform:</strong> browser op pc (met toetsenbord).</li>
+<li><strong>Spelen:</strong> <a href="https://www.gamepix.com/play/santa-games" rel="nofollow noopener" target="_blank">Santa Games op GamePix</a></li>
+</ul>
+<h3>3. Ren Kerstman</h3>
+<p>Ren Kerstman is een eindeloos renspel van DAB3Games waarin de Kerstman door de straten rent om cadeaus te bezorgen. Je ontwijkt alles op de weg en probeert zoveel mogelijk punten te scoren.</p>
+<ul>
+<li><strong>Voor wie:</strong> spelers die houden van korte rondes en hoge scores.</li>
+<li><strong>Platform:</strong> browser op pc, telefoon en tablet.</li>
+<li><strong>Spelen:</strong> <a href="https://1001spelletjes.nl/spellen/ren+kerstman.html" rel="nofollow noopener" target="_blank">Ren Kerstman op 1001 Spelletjes</a></li>
+</ul>
+<h3>4. Santa Claus Christmas Run</h3>
+<p>In dit behendigheidsspel van Video Igrice ren en spring je door de sneeuw om cadeaus te pakken en obstakels te ontwijken. De snelheid loopt steeds verder op, dus snelle reflexen zijn nodig.</p>
+<ul>
+<li><strong>Voor wie:</strong> wie graag een snel kerstman spel online speelt.</li>
+<li><strong>Platform:</strong> browser op pc en telefoon.</li>
+<li><strong>Spelen:</strong> <a href="https://www.y8.com/games/santa_claus_christmas_run" rel="nofollow noopener" target="_blank">Santa Claus Christmas Run op Y8</a></li>
+</ul>
+<h3>5. Google Santa Tracker</h3>
+<p>Google Santa Tracker is de digitale adventskalender van Google die de hele maand december open is. In het interactieve Kerstman-dorp vind je kleine spelletjes en leerzame activiteiten met de elfen.</p>
+<ul>
+<li><strong>Voor wie:</strong> het hele gezin en wie kerstspelletjes voor kinderen met afwisseling zoekt.</li>
+<li><strong>Platform:</strong> browser op pc en telefoon.</li>
+<li><strong>Spelen:</strong> <a href="https://santatracker.google.com/">Google Santa Tracker op Google</a></li>
+</ul>
+<h2 id="overzicht">Overzicht van alle 5 spellen</h2>
+<table>
+<thead><tr><th>Spel</th><th>Voor wie</th><th>Platform</th></tr></thead>
+<tbody>
+<tr><td>Kerstman Rendieren Redden</td><td>Gezinnen en fans van vaste levels</td><td>Browser op pc, telefoon en tablet (0,3 MB, zonder downloaden)</td></tr>
+<tr><td>Santa Games</td><td>Fans van 2D-platformspellen</td><td>Browser op pc (met toetsenbord)</td></tr>
+<tr><td>Ren Kerstman</td><td>Fans van eindeloze renspellen</td><td>Browser op pc, telefoon en tablet</td></tr>
+<tr><td>Santa Claus Christmas Run</td><td>Spelers met snelle reflexen</td><td>Browser op pc en telefoon</td></tr>
+<tr><td>Google Santa Tracker</td><td>Het hele gezin en kinderen</td><td>Browser op pc en telefoon</td></tr>
+</tbody></table>
+<h2 id="tips">Tips</h2>
+<p>Met deze tips kom je soepel door Kerstman Rendieren Redden:</p>
+<ul>
+<li><strong>Bezorg eerst alle pakjes.</strong> Loop langs alle wachtende kinderen aan de grachten voordat je naar de kooi van het rendier gaat.</li>
+<li><strong>Pas op voor het grachtwater.</strong> Val je erin, dan begin je opnieuw bij je laatste lantaarn, maar bezorgde pakjes blijven bezorgd.</li>
+<li><strong>Kies zelf een level.</strong> Via „9 RENDIER-LEVELS” spring je direct naar een van de 9 levels.</li>
+</ul>
+<h2 id="conclusie">Conclusie</h2>
+<p>Of je nu rustig cadeaus wilt bezorgen of je reflexen wilt testen in de sneeuw: aan online kerstspellen is in december genoeg keuze. Wie specifiek kerstspelletjes voor kinderen of voor het hele gezin zoekt, let het best op speelstijl en platform.</p>
+""",
+"bronnen": [
+    ("Kerstman Rendieren Redden – SpelletjesHiHi", MAIN + "/spel/rendieren-redden/"),
+    ("Santa Games – GamePix", "https://www.gamepix.com/play/santa-games"),
+    ("Ren Kerstman – 1001 Spelletjes", "https://1001spelletjes.nl/spellen/ren+kerstman.html"),
+    ("Santa Claus Christmas Run – Y8", "https://www.y8.com/games/santa_claus_christmas_run"),
+    ("Google Santa Tracker – Google", "https://santatracker.google.com/"),
+],
+},
 {
 "slug": "mahjong-solitaire-geschiedenis-en-uitleg",
 "cat": "kaartspellen", "trending": 1, "game": "mahjong-solitaire",
