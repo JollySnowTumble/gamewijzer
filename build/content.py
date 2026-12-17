@@ -13,9 +13,134 @@ CATS = [
      "intro": "Klassieke bordspellen zoals dammen, uitgelegd met de officiële regels."},
     {"slug": "arcade", "naam": "Arcade",
      "intro": "Ren-, spring- en behendigheidsspellen die je direct in je browser speelt."},
+    {"slug": "samen-spelen", "naam": "Samen spelen",
+     "intro": "Spellen voor twee spelers, naast elkaar op één apparaat of online op afstand."},
 ]
 
 ARTIKELEN = [
+{
+"slug": "spelletjes-voor-2-personen",
+"cat": "samen-spelen", "trending": 8, "game": "neon-parkour",
+"datum": "2026-12-17", "datum_nl": "17 december 2026",
+"titel": "Spelletjes voor 2 personen: 9 gratis spellen in je browser",
+"kort": "Spelletjes voor 2 personen",
+"desc": "Samen spelletjes voor 2 personen spelen in de browser? Wij zetten 9 gecontroleerde spellen op een rij: naast elkaar op één apparaat of online op afstand.",
+"platform": "Browser op telefoon en pc",
+"maker": "Verschillende makers (zie per spel)",
+"play": "<b>Samen spelen?</b> Speel Neon Parkour met z'n tweeën gratis bij SpelletjesHiHi, direct in je browser en zonder download.",
+"speel": [("Neon Parkour op SpelletjesHiHi", MAIN + "/spel/neon-parkour/"),
+          ("Dino Game Super op SpelletjesHiHi", MAIN + "/spel/dino-game-super/")],
+"body": """
+<p>Zin in gratis spelletjes voor 2? Je speelt ze op twee manieren: naast elkaar op één apparaat of als online spelletjes met vrienden op afstand. Hieronder staan negen gecontroleerde browsertitels in die twee groepen.</p>
+<h2 id="samen">Samen op één apparaat</h2>
+<p>Zit je samen achter één scherm? Deze vier spelletjes met z'n tweeën deel je op hetzelfde apparaat.</p>
+<h3>1. Neon Parkour</h3>
+<p>Gemaakt door SpelletjesHiHi: in Neon Parkour ren en spring je door een doolhof van neonblokken met lava, stekels, ontploffende blokken, glad ijs en teer. Je maakt dubbele sprongen en muursprongen. Speler 1 gebruikt W, A, S en D, speler 2 de pijltjestoetsen. In Team speel je 30 levels samen: drukplaten vasthouden, van elkaars schouder springen en allebei de poort halen, want valt één iemand, dan begin je samen opnieuw. In Laserrace kies je 1 van 5 banen en ren je voor de laser uit — de eerste bij de poort of wie overblijft wint. In Kroonjacht speel je in 1 van 3 arena's (30, 60 of 90 seconden), geef je de kroon bij aanraking door en verliest wie de kroon draagt als de tijd om is. Solo speel je Avontuur met 30 levels in 6 werelden.</p>
+<ul>
+<li><strong>Geschikt voor:</strong> pc-spelers die graag samenwerken én korte duels spelen.</li>
+<li><strong>Platform:</strong> browser op pc; met z'n tweeën op één toetsenbord.</li>
+<li><strong>Let op:</strong> gratis en zonder downloaden; de modi voor twee spelers zijn verborgen op een apparaat met alleen een touchscreen.</li>
+<li><strong>Spelen:</strong> <a href="https://spelletjeshihi.com/spel/neon-parkour/">Neon Parkour op SpelletjesHiHi</a></li>
+</ul>
+<h3>2. Dino Game Super</h3>
+<p>Gemaakt door SpelletjesHiHi: in Dino Game Super ren je met een pixeldino door een neonstad bij nacht. In 2P Duel hebben beide spelers 3 hartjes: botsen kost een hartje, een groen hartje herstelt er een en een bananenschil laat je tegenstander even tollen. Wie het langst overblijft krijgt een kroon en loopt nog een ereronde. Op het toetsenbord gebruikt de blauwe dino W, A of spatiebalk en de roze ↑, L of Enter; op een touchscreen tik je links voor blauw en rechts voor roze.</p>
+<ul>
+<li><strong>Geschikt voor:</strong> korte duels op pc, telefoon of tablet.</li>
+<li><strong>Platform:</strong> browser op pc, telefoon en tablet; staand en liggend.</li>
+<li><strong>Let op:</strong> gratis en zonder downloaden.</li>
+<li><strong>Spelen:</strong> <a href="https://spelletjeshihi.com/spel/dino-game-super/">Dino Game Super op SpelletjesHiHi</a></li>
+</ul>
+<h3>3. Fireboy and Watergirl 1: Forest Temple</h3>
+<p>Gemaakt door Oslo Albet: dit coöperatieve puzzel-platformspel is het eerste deel van de Fireboy and Watergirl-serie. Het verscheen in 2009 als Flash-spel en werd later herbouwd in HTML5. Fireboy loopt over lava maar niet door water, Watergirl andersom; samen haal je hendels over, druk je knoppen in en duw je dozen om 32 levels te halen.</p>
+<ul>
+<li><strong>Geschikt voor:</strong> duo's die graag puzzelen en samenwerken.</li>
+<li><strong>Platform:</strong> browser op pc (samen op één toetsenbord), ook op telefoon en tablet.</li>
+<li><strong>Spelen:</strong> <a href="https://www.crazygames.com/game/fireboy-and-watergirl-the-forest-temple" rel="nofollow noopener" target="_blank">Fireboy and Watergirl 1: Forest Temple op CrazyGames</a></li>
+</ul>
+<h3>4. Basketball Stars</h3>
+<p>Gemaakt door Madpuffers: Basketball Stars draait om korte potjes basketbal in 1-tegen-1 of 2-tegen-2 waarin je in één minuut de meeste punten scoort. Je pakt de bal af, blokt schoten en werpt op de ring. Op één apparaat speel je tegen elkaar (1v1) of samen tegen de computer (co-op 2v2).</p>
+<ul>
+<li><strong>Geschikt voor:</strong> fans van korte sportduels.</li>
+<li><strong>Platform:</strong> browser op pc (samen op één toetsenbord), ook op telefoon en tablet.</li>
+<li><strong>Spelen:</strong> <a href="https://poki.com/nl/g/basketball-stars" rel="nofollow noopener" target="_blank">Basketball Stars op Poki</a></li>
+</ul>
+<h2 id="online">Online spelen op afstand</h2>
+<p>Niet op dezelfde plek? Deze vijf spelletjes voor 2 personen online speel je eenvoudig op afstand.</p>
+<h3>5. Smash Karts</h3>
+<p>Smash Karts is een gratis online multiplayer kartspel in io-stijl. Je stapt in een kart en neemt het in een arena op tegen andere spelers. Je kunt ook een privégame maken en je vriend uitnodigen met een code.</p>
+<ul>
+<li><strong>Geschikt voor:</strong> liefhebbers van snelle kartgevechten.</li>
+<li><strong>Platform:</strong> browser op pc en telefoon.</li>
+<li><strong>Spelen:</strong> <a href="https://smashkarts.io/">Smash Karts op smashkarts.io</a></li>
+</ul>
+<h3>6. skribbl.io</h3>
+<p>skribbl.io is een gratis teken- en raadspel in Pictionary-stijl. Om de beurt kiest iemand een woord om te tekenen terwijl anderen raden voor punten. Je opent een privékamer voor 2 tot 20 spelers, stuurt de link door en kunt kiezen voor Nederlandse woorden.</p>
+<ul>
+<li><strong>Geschikt voor:</strong> creatieve online spelletjes met vrienden op afstand.</li>
+<li><strong>Platform:</strong> browser op pc en telefoon.</li>
+<li><strong>Spelen:</strong> <a href="https://skribbl.io/">skribbl.io</a></li>
+</ul>
+<h3>7. papergames.io</h3>
+<p>Op papergames.io speel je klassieke spellen voor twee personen: Zeeslag, Boter-kaas-en-eieren, Vier op een rij, schaken, dammen en backgammon. Kies een spel, klik op „Play with a friend” en stuur de link door, zodat de ander met één klik meedoet. Je speelt als gast, zonder registratie.</p>
+<ul>
+<li><strong>Geschikt voor:</strong> fans van bord- en papierklassiekers.</li>
+<li><strong>Platform:</strong> browser op pc en telefoon, ook apps voor Android en iOS.</li>
+<li><strong>Let op:</strong> gratis, maar met advertenties.</li>
+<li><strong>Spelen:</strong> <a href="https://papergames.io/" rel="nofollow noopener" target="_blank">papergames.io</a></li>
+</ul>
+<h3>8. Lichess</h3>
+<p>Lichess is een gratis, open-source schaakserver op basis van vrijwilligers en donaties. Je schaakt er tegen vrienden, de computer of willekeurige spelers, zonder registratie.</p>
+<ul>
+<li><strong>Geschikt voor:</strong> schakers die reclamevrij willen spelen.</li>
+<li><strong>Platform:</strong> browser op pc en telefoon, ook een app.</li>
+<li><strong>Let op:</strong> helemaal gratis en zonder advertenties.</li>
+<li><strong>Spelen:</strong> <a href="https://lichess.org/">Lichess op lichess.org</a></li>
+</ul>
+<h3>9. Lidraughts</h3>
+<p>Lidraughts is een gratis, open-source site om online te dammen. Via „Play with a friend” daag je een vriend uit, met meerdere damvarianten waaronder Fries dammen.</p>
+<ul>
+<li><strong>Geschikt voor:</strong> damspelers zonder account of reclame.</li>
+<li><strong>Platform:</strong> in de browser zonder registratie, ook een app.</li>
+<li><strong>Let op:</strong> gratis en zonder advertenties.</li>
+<li><strong>Spelen:</strong> <a href="https://lidraughts.org/">Lidraughts op lidraughts.org</a></li>
+</ul>
+<h2 id="overzicht">Overzicht van alle 9 spellen</h2>
+<table>
+<thead><tr><th>Spel</th><th>Samen of op afstand</th><th>Geschikt voor</th><th>Platform</th></tr></thead>
+<tbody>
+<tr><td>Neon Parkour</td><td>Samen op één apparaat</td><td>Samenwerken en pc-duels</td><td>Browser op pc (één toetsenbord)</td></tr>
+<tr><td>Dino Game Super</td><td>Samen op één apparaat</td><td>Korte duels op één scherm</td><td>Browser op pc, telefoon en tablet</td></tr>
+<tr><td>Fireboy and Watergirl 1: Forest Temple</td><td>Samen op één apparaat</td><td>Coöperatieve puzzel-platformers</td><td>Browser op pc (samen op één toetsenbord), ook op telefoon en tablet</td></tr>
+<tr><td>Basketball Stars</td><td>Samen op één apparaat</td><td>Basketbalduels (1v1 of 2v2)</td><td>Browser op pc (samen op één toetsenbord), ook op telefoon en tablet</td></tr>
+<tr><td>Smash Karts</td><td>Online op afstand</td><td>Kartgevechten in een arena</td><td>Browser op pc en telefoon</td></tr>
+<tr><td>skribbl.io</td><td>Online op afstand</td><td>Tekenen en raden</td><td>Browser op pc en telefoon</td></tr>
+<tr><td>papergames.io</td><td>Online op afstand</td><td>Klassieke bordspellen</td><td>Browser, Android en iOS</td></tr>
+<tr><td>Lichess</td><td>Online op afstand</td><td>Reclamevrij schaken</td><td>Browser en app</td></tr>
+<tr><td>Lidraughts</td><td>Online op afstand</td><td>Dammen en Fries dammen</td><td>Browser zonder registratie, ook app</td></tr>
+</tbody></table>
+<h2 id="tips">Tips</h2>
+<p>Met deze tips haal je meer uit spelletjes met z'n tweeën in Neon Parkour en Dino Game Super:</p>
+<ul>
+<li><strong>Werk samen in Neon Parkour Team.</strong> Houd drukplaten vast en spring vanaf elkaars schouder; valt één speler, dan moet het level opnieuw.</li>
+<li><strong>Raak de ander op tijd in Kroonjacht.</strong> Wie de kroon draagt als de tijd om is, verliest.</li>
+<li><strong>Verzamel scherven (◆) in Neon Parkour.</strong> Daarmee speel je nieuwe runners vrij.</li>
+<li><strong>Pak groene hartjes in Dino Game Super.</strong> Zo herstel je een verloren hartje, en let op de bananenschillen waarmee je je tegenstander even laat tollen.</li>
+</ul>
+<h2 id="conclusie">Conclusie</h2>
+<p>Of je nu één toetsenbord deelt of via een link afspreekt, er zijn genoeg leuke spelletjes voor 2 personen zonder download. Kies gewoon het spel dat past bij jullie apparaat en speelstijl.</p>
+""",
+"bronnen": [
+    ("Neon Parkour – SpelletjesHiHi", MAIN + "/spel/neon-parkour/"),
+    ("Dino Game Super – SpelletjesHiHi", MAIN + "/spel/dino-game-super/"),
+    ("Fireboy and Watergirl 1: Forest Temple – CrazyGames", "https://www.crazygames.com/game/fireboy-and-watergirl-the-forest-temple"),
+    ("Basketball Stars – Poki", "https://poki.com/nl/g/basketball-stars"),
+    ("Smash Karts – Smash Karts", "https://smashkarts.io/"),
+    ("skribbl.io – skribbl.io", "https://skribbl.io/"),
+    ("papergames.io – papergames.io", "https://papergames.io/"),
+    ("Lichess – Lichess", "https://lichess.org/"),
+    ("Lidraughts – Lidraughts", "https://lidraughts.org/"),
+],
+},
 {
 "slug": "kerstman-spelletjes-gratis",
 "cat": "arcade", "trending": 7, "game": "rendieren-redden",
